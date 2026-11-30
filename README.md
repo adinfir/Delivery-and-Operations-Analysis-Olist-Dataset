@@ -98,7 +98,7 @@ The dashboard brings together the main findings from this analysis, covering ave
 ## Repository Structure
 
 ```text
-Olist-Delivery-and-Operations/
+Delivery-and-Operations-Analysis-Olist-Dataset/
 ├── README.md
 ├── Delivery and Operations Analysis.ipynb
 └── Dashboard/
