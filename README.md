@@ -31,6 +31,7 @@ This project uses the Olist Brazilian E-Commerce Public Dataset from Kaggle.
 - `customers_dataset`
 
 **Data Scope:**
+- The analysis only includes orders with `order_status = 'delivered'`.
 - Delivery analysis focuses on orders with available actual delivery dates.
 - Actual delivery time is calculated from the purchase date to the actual delivery date.
 - Estimated delivery time is calculated from the purchase date to the estimated delivery date.
